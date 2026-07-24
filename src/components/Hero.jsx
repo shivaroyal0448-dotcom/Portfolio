@@ -29,7 +29,7 @@ const Hero = () => {
         {/* RIGHT SIDE: IMAGE SQUARE BOX */}
         <div className="hero-right">
           <div className="hero-image-box">
-            <img src="./public/images/image.png" alt="Siva Prasad - Python Full Stack Developer" />
+            <img src="/images/image.png" alt="Siva Prasad - Python Full Stack Developer" />
           </div>
         </div>
       </div>

@@ -15,7 +15,7 @@ const Projects = () => {
       desc: 'Built a full-stack hotel booking web application with user authentication, hotel and room management, online booking, and an admin dashboard. Utilized React.js, Node.js, Express.js, MySQL, and REST APIs to deliver a scalable and responsive solution.',
       tech: ['Node.js', 'React.js+Vite', 'Tailwind', 'Clerk', 'Java Script'],
       color: '#f43f5e',
-      img: './public/images/heroimage.png',
+      img: '/images/heroImage.png',
       link: 'https://hotel-bookingroyal.netlify.app/'   // 👈 Hotel booking project link
     },
     {
